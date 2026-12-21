@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="mildShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+    <filter id="blurSteam" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    
+        <radialGradient id="dishBg" cx="45%" cy="40%" r="72%">
+          <stop offset="0%" stop-color="#065f46"/>
+          <stop offset="100%" stop-color="#022c22"/>
+        </radialGradient>
+        
+        
+  </defs>
+  <rect width="512" height="512" fill="url(#dishBg)"/>
+
+        <g filter="url(#softShadow)">
+          <g transform="translate(175, 215)">
+            <circle cx="0" cy="0" r="118" fill="#f8fafc"/>
+            <circle cx="0" cy="0" r="102" fill="#fefce8"/>
+            <path d="M-40,-10 q40,-35 80,0 q-40,35 -80,0" stroke="#92400e" stroke-width="5" fill="none" opacity="0.5"/>
+            <path d="M26.6,15.4 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(123.1 26.6 15.4)"/>
+  <path d="M-41.0,28.9 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(140.8 -41.0 28.9)"/>
+  <path d="M-65.7,14.5 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(43.9 -65.7 14.5)"/>
+  <path d="M35.6,-55.8 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(39.2 35.6 -55.8)"/>
+  <path d="M-16.9,14.6 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(149.3 -16.9 14.6)"/>
+  <path d="M-51.7,17.3 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(54.4 -51.7 17.3)"/>
+  <path d="M14.4,-65.6 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(67.7 14.4 -65.6)"/>
+  <path d="M41.7,-45.2 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(77.8 41.7 -45.2)"/>
+  <path d="M26.1,54.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(133.0 26.1 54.7)"/>
+  <path d="M16.2,-30.2 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(47.7 16.2 -30.2)"/>
+  <path d="M-69.2,-9.8 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(161.8 -69.2 -9.8)"/>
+  <path d="M13.3,30.0 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(169.4 13.3 30.0)"/>
+  <path d="M-54.2,31.9 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(51.0 -54.2 31.9)"/>
+  <path d="M7.5,-57.1 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(101.4 7.5 -57.1)"/>
+  <path d="M-19.5,-38.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(161.9 -19.5 -38.7)"/>
+  <path d="M-24.7,-42.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(63.6 -24.7 -42.7)"/>
+  <path d="M-54.7,32.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(130.8 -54.7 32.7)"/>
+  <path d="M25.0,-23.9 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(104.6 25.0 -23.9)"/>
+  <path d="M14.1,18.9 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(8.4 14.1 18.9)"/>
+  <path d="M24.3,-16.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(164.3 24.3 -16.7)"/>
+  <path d="M-60.9,35.2 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(90.7 -60.9 35.2)"/>
+  <path d="M-16.8,17.2 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(149.9 -16.8 17.2)"/>
+          </g>
+          <g transform="translate(340, 315)">
+            <circle cx="0" cy="0" r="114" fill="#e2e8f0"/>
+            <circle cx="0" cy="0" r="98" fill="#f0fdf4"/>
+            <rect x="-48" y="-42" width="22" height="22" rx="4" fill="#ef4444" transform="rotate(15 -48 -42)"/>
+            <rect x="18" y="-48" width="22" height="22" rx="4" fill="#22c55e" transform="rotate(-12 18 -48)"/>
+            <rect x="-20" y="14" width="24" height="24" rx="4" fill="#be123c" transform="rotate(24 -20 14)"/>
+            <rect x="28" y="10" width="22" height="22" rx="4" fill="#4ade80" transform="rotate(-20 28 10)"/>
+            <rect x="-56" y="18" width="20" height="20" rx="4" fill="#22c55e"/>
+            <rect x="-4" y="-22" width="20" height="20" rx="4" fill="#ef4444"/>
+          </g>
+        </g>
+        
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="mildShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+    <filter id="blurSteam" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    
+        <radialGradient id="dishBg" cx="45%" cy="40%" r="72%">
+          <stop offset="0%" stop-color="#3b1d12"/>
+          <stop offset="100%" stop-color="#120805"/>
+        </radialGradient>
+        <linearGradient id="chocGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#78350f"/><stop offset="100%" stop-color="#2e1206"/>
+        </linearGradient>
+        
+  </defs>
+  <rect width="512" height="512" fill="url(#dishBg)"/>
+
+        <g filter="url(#softShadow)" transform="translate(256, 275)">
+          <line x1="28" y1="-210" x2="-10" y2="-45" stroke="#fbbf24" stroke-width="12" stroke-linecap="round"/>
+          <path d="M-86,-95 L86,-95 L64,135 C60,158 -60,158 -64,135 Z" fill="url(#chocGrad)" stroke="#d6d3d1" stroke-width="5"/>
+          <!-- Whipped cream -->
+          <ellipse cx="0" cy="-98" rx="84" ry="30" fill="#fffbeb"/>
+          <ellipse cx="0" cy="-126" rx="64" ry="26" fill="#ffffff"/>
+          <ellipse cx="0" cy="-152" rx="40" ry="22" fill="#fffbeb"/>
+          <!-- Chocolate drizzle -->
+          <path d="M-45,-125 q20,25 45,-5 q20,30 45,-2" stroke="#451a03" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <rect x="-12" y="-168" width="12" height="12" fill="#451a03" transform="rotate(20 -12 -168)"/>
+          <rect x="14" y="-154" width="10" height="10" fill="#78350f" transform="rotate(-15 14 -154)"/>
+        </g>
+        
+</svg>

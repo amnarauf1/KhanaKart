@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="mildShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+    <filter id="blurSteam" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    
+    <radialGradient id="bgKC" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#3a1c12"/>
+      <stop offset="55%" stop-color="#1b120e"/>
+      <stop offset="100%" stop-color="#0b0807"/>
+    </radialGradient>
+    <radialGradient id="emberGlow" cx="50%" cy="95%" r="55%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#dc2626" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="karahiGravy" cx="45%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="55%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </radialGradient>
+    <linearGradient id="naanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="60%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    
+  </defs>
+  
+    <rect width="800" height="480" fill="url(#bgKC)"/>
+    <rect width="800" height="480" fill="url(#emberGlow)"/>
+    <!-- Charcoal embers -->
+    <g opacity="0.85">
+      <ellipse cx="140" cy="445" rx="45" ry="14" fill="#ea580c" filter="url(#glow)"/>
+      <ellipse cx="380" cy="455" rx="80" ry="16" fill="#f97316" filter="url(#glow)"/>
+      <ellipse cx="640" cy="440" rx="55" ry="14" fill="#dc2626" filter="url(#glow)"/>
+    </g>
+    <!-- Blistered Naan on left -->
+    <g filter="url(#softShadow)" transform="translate(145, 290) rotate(-14)">
+      <ellipse cx="0" cy="0" rx="115" ry="72" fill="url(#naanGrad)"/>
+      <ellipse cx="-25" cy="-15" rx="22" ry="12" fill="#78350f" opacity="0.45"/>
+      <ellipse cx="35" cy="14" rx="24" ry="13" fill="#78350f" opacity="0.4"/>
+      <ellipse cx="10" cy="-28" rx="16" ry="8" fill="#fef3c7" opacity="0.45"/>
+      <ellipse cx="-60.8" cy="11.0" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(166.4 -60.8 11.0)"/>
+  <ellipse cx="-75.0" cy="13.8" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(34.2 -75.0 13.8)"/>
+  <ellipse cx="-51.9" cy="-32.4" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(16.9 -51.9 -32.4)"/>
+  <ellipse cx="39.2" cy="28.5" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(160.3 39.2 28.5)"/>
+  <ellipse cx="-44.2" cy="-17.8" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(81.5 -44.2 -17.8)"/>
+  <ellipse cx="-55.5" cy="-31.9" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(11.4 -55.5 -31.9)"/>
+  <ellipse cx="15.3" cy="22.9" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(5.4 15.3 22.9)"/>
+  <ellipse cx="-30.1" cy="34.1" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(35.2 -30.1 34.1)"/>
+  <ellipse cx="-38.2" cy="-27.3" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(119.2 -38.2 -27.3)"/>
+  <ellipse cx="-30.5" cy="-26.4" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(99.2 -30.5 -26.4)"/>
+  <ellipse cx="-12.5" cy="-27.1" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(41.3 -12.5 -27.1)"/>
+  <ellipse cx="62.7" cy="7.0" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(19.4 62.7 7.0)"/>
+  <ellipse cx="30.1" cy="-25.5" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(172.4 30.1 -25.5)"/>
+  <ellipse cx="18.6" cy="46.9" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(9.4 18.6 46.9)"/>
+  <ellipse cx="53.2" cy="-3.9" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(13.1 53.2 -3.9)"/>
+  <ellipse cx="7.9" cy="-25.6" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(15.7 7.9 -25.6)"/>
+  <ellipse cx="54.2" cy="3.0" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(166.1 54.2 3.0)"/>
+  <ellipse cx="0.6" cy="15.9" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(10.8 0.6 15.9)"/>
+  <ellipse cx="27.9" cy="33.6" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(80.5 27.9 33.6)"/>
+  <ellipse cx="74.2" cy="-4.1" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(75.5 74.2 -4.1)"/>
+  <ellipse cx="41.0" cy="21.7" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(38.3 41.0 21.7)"/>
+  <ellipse cx="55.2" cy="-37.2" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(106.7 55.2 -37.2)"/>
+  <ellipse cx="13.0" cy="30.4" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(153.8 13.0 30.4)"/>
+  <ellipse cx="31.4" cy="5.0" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(79.5 31.4 5.0)"/>
+  <ellipse cx="6.9" cy="-28.4" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(53.3 6.9 -28.4)"/>
+  <ellipse cx="34.7" cy="10.3" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(114.6 34.7 10.3)"/>
+  <ellipse cx="-41.7" cy="-18.1" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(81.6 -41.7 -18.1)"/>
+  <ellipse cx="15.5" cy="-16.0" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(69.5 15.5 -16.0)"/>
+  <ellipse cx="-15.1" cy="22.2" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(109.9 -15.1 22.2)"/>
+  <ellipse cx="36.7" cy="33.3" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(99.7 36.7 33.3)"/>
+  <ellipse cx="48.8" cy="-26.2" rx="3.2" ry="1.6" fill="#fef3c7" transform="rotate(75.9 48.8 -26.2)"/>
+  <ellipse cx="47.1" cy="22.6" rx="3.2" ry="1.6" fill="#1c1917" transform="rotate(45.9 47.1 22.6)"/>
+      <path d="M-56.0,5.2 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(120.0 -56.0 5.2)"/>
+  <path d="M-51.4,27.0 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(86.9 -51.4 27.0)"/>
+  <path d="M21.5,-30.9 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(108.3 21.5 -30.9)"/>
+  <path d="M55.3,0.3 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(176.0 55.3 0.3)"/>
+  <path d="M34.9,32.4 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(10.6 34.9 32.4)"/>
+  <path d="M51.8,15.0 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(60.7 51.8 15.0)"/>
+  <path d="M6.1,-11.3 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(165.4 6.1 -11.3)"/>
+  <path d="M-21.1,-0.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(177.7 -21.1 -0.7)"/>
+  <path d="M34.6,16.9 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(24.3 34.6 16.9)"/>
+  <path d="M38.6,-20.2 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(175.7 38.6 -20.2)"/>
+  <path d="M-46.9,-9.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(15.0 -46.9 -9.7)"/>
+  <path d="M-47.2,15.1 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(85.8 -47.2 15.1)"/>
+    </g>
+    <!-- Cast Iron Karahi Wok in center -->
+    <g filter="url(#softShadow)" transform="translate(415, 255)">
+      <path d="M-165,-10 L-198,-26 C-205,-14 -195,2 -162,8 Z" fill="#292524"/>
+      <path d="M165,-10 L198,-26 C205,-14 195,2 162,8 Z" fill="#292524"/>
+      <ellipse cx="0" cy="15" rx="170" ry="110" fill="#1c1917"/>
+      <ellipse cx="0" cy="0" rx="168" ry="102" fill="#292524" stroke="#44403c" stroke-width="4"/>
+      <ellipse cx="0" cy="4" rx="146" ry="84" fill="url(#karahiGravy)"/>
+      <!-- Mutton/Chicken chunks -->
+      <ellipse cx="-48" cy="-15" rx="34" ry="20" fill="#991b1b"/>
+      <ellipse cx="38" cy="-20" rx="36" ry="22" fill="#7c2d12"/>
+      <ellipse cx="-10" cy="24" rx="40" ry="22" fill="#9a3412"/>
+      <ellipse cx="58" cy="22" rx="30" ry="18" fill="#b45309"/>
+      <ellipse cx="-65" cy="20" rx="26" ry="16" fill="#92400e"/>
+      <!-- Tomato & green chili -->
+      <circle cx="-18" cy="-28" r="10" fill="#ef4444"/>
+      <circle cx="52" cy="2" r="9" fill="#ef4444"/>
+      <path d="M-30,6 q22,-14 44,-2" stroke="#22c55e" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M14,30 q18,-12 36,4" stroke="#16a34a" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <!-- Ginger juliennes -->
+      <line x1="-12" y1="-8" x2="14" y2="4" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/>
+      <line x1="18" y1="-12" x2="-4" y2="8" stroke="#fef3c7" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M-43.1,-49.3 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(93.7 -43.1 -49.3)"/>
+  <path d="M20.2,34.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(95.3 20.2 34.7)"/>
+  <path d="M33.5,25.4 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(46.9 33.5 25.4)"/>
+  <path d="M98.5,-11.3 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(139.2 98.5 -11.3)"/>
+  <path d="M85.6,7.0 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(158.2 85.6 7.0)"/>
+  <path d="M56.0,27.5 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(155.9 56.0 27.5)"/>
+  <path d="M23.2,-37.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(17.9 23.2 -37.7)"/>
+  <path d="M-90.0,26.6 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(79.3 -90.0 26.6)"/>
+  <path d="M-70.4,-18.9 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(28.5 -70.4 -18.9)"/>
+  <path d="M50.9,-8.5 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(98.1 50.9 -8.5)"/>
+  <path d="M39.0,17.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(34.5 39.0 17.7)"/>
+  <path d="M-25.0,-14.3 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(127.0 -25.0 -14.3)"/>
+  <path d="M100.9,-15.8 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(106.9 100.9 -15.8)"/>
+  <path d="M-77.2,5.4 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(66.4 -77.2 5.4)"/>
+  <path d="M69.2,-43.6 q5,-5 9,0 q-5,5 -9,0 Z" fill="#15803d" transform="rotate(44.1 69.2 -43.6)"/>
+  <path d="M-72.3,8.8 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(121.6 -72.3 8.8)"/>
+  <path d="M-3.2,22.1 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(51.1 -3.2 22.1)"/>
+  <path d="M-12.2,24.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(79.0 -12.2 24.7)"/>
+  <path d="M-10.3,-11.8 q5,-5 9,0 q-5,5 -9,0 Z" fill="#166534" transform="rotate(37.7 -10.3 -11.8)"/>
+  <path d="M69.6,-8.8 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(83.3 69.6 -8.8)"/>
+  <path d="M-89.1,-1.8 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(2.9 -89.1 -1.8)"/>
+  <path d="M-17.9,-13.7 q5,-5 9,0 q-5,5 -9,0 Z" fill="#22c55e" transform="rotate(22.7 -17.9 -13.7)"/>
+    </g>
+    <!-- Skewered Malai Boti on right -->
+    <g filter="url(#softShadow)" transform="translate(650, 220) rotate(28)">
+      <line x1="-120" y1="0" x2="135" y2="0" stroke="#d6d3d1" stroke-width="5" stroke-linecap="round"/>
+      <rect x="-78" y="-22" width="38" height="44" rx="14" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+      <rect x="-32" y="-24" width="40" height="48" rx="15" fill="#fcd34d" stroke="#92400e" stroke-width="2"/>
+      <rect x="16" y="-22" width="38" height="44" rx="14" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+      <rect x="62" y="-20" width="36" height="40" rx="13" fill="#f59e0b" stroke="#78350f" stroke-width="2"/>
+      <ellipse cx="-58" cy="-8" rx="9" ry="4" fill="#451a03" opacity="0.6"/>
+      <ellipse cx="-12" cy="8" rx="11" ry="4" fill="#451a03" opacity="0.55"/>
+      <ellipse cx="36" cy="-6" rx="9" ry="4" fill="#451a03" opacity="0.5"/>
+    </g>
+    <!-- Mint Chutney Bowl -->
+    <g filter="url(#mildShadow)" transform="translate(655, 375)">
+      <circle cx="0" cy="0" r="48" fill="#e7e5e4"/>
+      <circle cx="0" cy="0" r="40" fill="#22c55e"/>
+      <circle cx="-10" cy="-10" r="14" fill="#4ade80" opacity="0.45"/>
+    </g>
+    <path d="M340,165 c14,-35 -14,-70 8.4,-105" stroke="#ffffff" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.22" filter="url(#blurSteam)"/>
+  <path d="M410,165 c-14,-35 14,-70 -8.4,-105" stroke="#ffffff" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.22" filter="url(#blurSteam)"/>
+  <path d="M475,165 c14,-35 -14,-70 8.4,-105" stroke="#ffffff" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.22" filter="url(#blurSteam)"/>
+    
+</svg>
